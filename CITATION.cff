@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use Hedonic, please cite the software and the associated article."
 type: software
 title: "Hedonic"
-version: "2.1.0"
+version: "2.1.1"
 authors:
   - family-names: "Felipe"
     given-names: "Lucas Lopes"
