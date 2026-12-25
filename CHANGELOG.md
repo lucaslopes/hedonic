@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.1.1
+
+- Security update for the documentation site and its development tools.
+  The site now builds with Vite 8.3.8 and Rolldown 1.2.19. ESLint 10.17.0
+  and typescript-eslint 8.77.0 use minimatch 11.0.22. The lockfile also
+  updates cross-spawn to 7.1.2, parse5 to 8.1.1 and semver to 6.3.2 and 7.8.6.
+- The wheel workflow tests WebAssembly with Wasmtime 50.0.5. The root
+  Python lockfile now covers the command-line extras.
+- The Python API, command line and numerical results are compatible with
+  2.1.0. The core's version changes its source digest, and the three
+  matching fingerprints keep existing experiment records valid.
+
 ## 2.1.0
 
 - The core is now written in Rust (`native/rust/`, compiled by maturin into

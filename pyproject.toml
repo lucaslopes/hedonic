@@ -1,6 +1,6 @@
 [project]
 name = "hedonic"
-version = "2.1.0"
+version = "2.1.1"
 description = "Community detection with hedonic games: best-response local moving to an equilibrium, disjoint and overlapping, in a purpose-built Rust core"
 readme = "README.md"
 license = "GPL-3.0-or-later"

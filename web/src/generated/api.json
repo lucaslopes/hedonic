@@ -7,7 +7,7 @@
   },
   "package": {
     "name": "hedonic",
-    "version": "2.1.0",
+    "version": "2.1.1",
     "requiresPython": ">=3.12",
     "dependencies": [
       "igraph>=1.0",

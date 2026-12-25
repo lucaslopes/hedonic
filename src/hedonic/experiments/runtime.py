@@ -83,6 +83,10 @@ CORE_CLASSES: dict[tuple[str, str, str], dict] = {
                             "engines (tests/test_arrays.py against Game, bit for bit); built with PyO3 0.29.3, which changes no "
                             "engine; the module names its build_profile and opt_level (build.rs, lib.rs), which "
                             "change no engine; the same three fingerprints"},
+            "51da2fc97c5ee16d7e1a2bfd29d8d2ca96b695624ce1ba6afcfb56a8fc6d106d": {
+                "tag": "v2.1.1", "releases": "2.1.1",
+                "evidence": "Only the crate and module versions changed in the core. The partition, cover "
+                            "and audit fingerprints match 2.1.0."},
         },
     },
 }
@@ -97,6 +101,9 @@ EQUIVALENT_CORES: dict[str, str] = {
         "ead786fe4cede5140154d802b12e5d8efbf39278280b29f5a3d93a4e7a67b2a4",
     # 2.1.0: the Rust core (see CORE_CLASSES).
     "df650f3c55b4e84cf1af1708c35ecd9c200c96c1eaddc516d8ab524340f2c258":
+        "ead786fe4cede5140154d802b12e5d8efbf39278280b29f5a3d93a4e7a67b2a4",
+    # 2.1.1: security release (see CORE_CLASSES).
+    "51da2fc97c5ee16d7e1a2bfd29d8d2ca96b695624ce1ba6afcfb56a8fc6d106d":
         "ead786fe4cede5140154d802b12e5d8efbf39278280b29f5a3d93a4e7a67b2a4",
 }
 

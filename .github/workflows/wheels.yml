@@ -99,7 +99,7 @@ jobs:
       - uses: bytecodealliance/actions/wasmtime/setup@v1
         if: matrix.runner == 'wasmtime'
         with:
-          version: "v49.0.4"
+          version: "v50.0.5"
       # Release (the pins as the wheels compile them), the soft fma everywhere, and debug
       # (every debug assertion the unchecked paths state, overflow checks).
       - name: Cargo tests (release, soft fma, debug)
